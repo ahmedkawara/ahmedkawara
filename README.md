@@ -4,8 +4,8 @@
 
 **High School Graduate · Building Practical Energy & Engineering Web Tools**
 
-[![Live Portfolio Project](https://img.shields.io/badge/Live%20Demo-Home%20Energy%20Analyzer-0EA5E9?style=for-the-badge&logo=githubpages&logoColor=white)](https://ahmedkawara207-hue.github.io/Home-Energy-Analyzer/)
-[![GitHub](https://img.shields.io/badge/GitHub-ahmedkawara207--hue-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedkawara207-hue)
+[![Live Portfolio Project](https://img.shields.io/badge/Live%20Demo-Home%20Energy%20Analyzer-0EA5E9?style=for-the-badge&logo=githubpages&logoColor=white)](https://ahmedkawara.github.io/Home-Energy-Analyzer/)
+[![GitHub](https://img.shields.io/badge/GitHub-ahmedkawara-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedkawara)
 
 </div>
 
@@ -21,14 +21,14 @@
 
 ## Featured Project
 
-### [Home Energy & Cost Analyzer](https://github.com/ahmedkawara207-hue/Home-Energy-Analyzer)
+### [Home Energy & Cost Analyzer](https://github.com/ahmedkawara/Home-Energy-Analyzer)
 
 A single-file interactive web app that estimates household appliance electricity consumption and cost, compares theoretical estimates with actual meter readings, and exports print-ready PDF and UTF-8 CSV reports.
 
 | Link | Description |
 | :--- | :--- |
-| **[Live Demo](https://ahmedkawara207-hue.github.io/Home-Energy-Analyzer/)** | Try the app directly in your browser (GitHub Pages) |
-| **[Source Code](https://github.com/ahmedkawara207-hue/Home-Energy-Analyzer)** | Full repository, documentation, and MIT license |
+| **[Live Demo](https://ahmedkawara.github.io/Home-Energy-Analyzer/)** | Try the app directly in your browser (GitHub Pages) |
+| **[Source Code](https://github.com/ahmedkawara/Home-Energy-Analyzer)** | Full repository, documentation, and MIT license |
 
 **Key highlights:**
 - **Dashboard & KPIs:** Daily, monthly (30-day), and annual kWh/cost estimates with theoretical CO₂ footprint.
@@ -59,12 +59,12 @@ A single-file interactive web app that estimates household appliance electricity
 - أعمل على تحويل المعادلات الفيزيائية والحسابات اليومية إلى **أدوات ويب تفاعلية بسيطة ومتعددة اللغات**.
 - أركز على دعم الواجهات **العربية (RTL) والإنجليزية والروسية** لإتاحة الأدوات التعليمية لأكبر عدد من المستخدمين.
 
-### المشروع الرئيسي: [محلل الطاقة والتكلفة المنزلية](https://github.com/ahmedkawara207-hue/Home-Energy-Analyzer)
+### المشروع الرئيسي: [محلل الطاقة والتكلفة المنزلية](https://github.com/ahmedkawara/Home-Energy-Analyzer)
 
 تطبيق ويب تفاعلي في ملف واحد لحساب استهلاك الأجهزة الكهربائية وتكلفتها، ومحاكاة توفير الطاقة والألواح الشمسية، ومقارنة القيم التقديرية بقراءات العداد الفعلية، مع تصدير تقارير **PDF** و**CSV**.
 
-- **التجربة المباشرة:** [افتح التطبيق عبر GitHub Pages](https://ahmedkawara207-hue.github.io/Home-Energy-Analyzer/)
-- **الكود المصدري:** [Home-Energy-Analyzer على GitHub](https://github.com/ahmedkawara207-hue/Home-Energy-Analyzer)
+- **التجربة المباشرة:** [افتح التطبيق عبر GitHub Pages](https://ahmedkawara.github.io/Home-Energy-Analyzer/)
+- **الكود المصدري:** [Home-Energy-Analyzer على GitHub](https://github.com/ahmedkawara/Home-Energy-Analyzer)
 
 </div>
 
